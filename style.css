@@ -1,0 +1,17 @@
+
+        *{
+            background-color: black;
+        
+        }
+        #box{
+            background-color:  rgb(142, 32, 71);
+            height: 100px;
+            width: 100px;
+            position: relative;
+            
+            border-radius: 50%;
+            justify-content: center;
+            text-align: center;
+            font-size: 20px;
+            transform: 0.6em;
+        }
